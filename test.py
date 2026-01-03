@@ -3,5 +3,5 @@ def greet(name):
             )
     
 greet(
-    
+    "User"
 )
